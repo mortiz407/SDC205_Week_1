@@ -9,6 +9,7 @@ if num1 > num2:
     print('Number 1 is larger than Number 2')
 elif num1 < num2:
     print("Number 2 is larger")
-print({Name})
-print({StuID})
+print(Name)
+print(StuID)
+
 
